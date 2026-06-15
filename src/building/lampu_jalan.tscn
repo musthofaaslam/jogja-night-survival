@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bpc4okivvpk4r"]
+
+[ext_resource type="Texture2D" uid="uid://v2y3tnv8pmjr" path="res://assets/Desain_tanpa_judul-removebg-preview.png" id="1_1tlwc"]
+[ext_resource type="Script" uid="uid://dv0efy0qgdxf8" path="res://src/building/point_light_2d.gd" id="2_1tlwc"]
+
+[node name="lampu_jalan" type="Node2D" unique_id=1783946218]
+
+[node name="LampuJalan" type="StaticBody2D" parent="." unique_id=227624115]
+
+[node name="PointLight2D" type="PointLight2D" parent="LampuJalan" unique_id=272863857]
+color = Color(1, 0.8980392, 0.7019608, 0.7607843)
+shadow_enabled = true
+texture = ExtResource("1_1tlwc")
+texture_scale = 2.5
+height = 150.0
+script = ExtResource("2_1tlwc")

@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://bufv44r2g1yyn"]
+
+[ext_resource type="Script" uid="uid://c5ix2p1fegwmy" path="res://src/actors/klitih.gd" id="1_vkfxy"]
+[ext_resource type="Texture2D" uid="uid://ih8qwgpdtb02" path="res://assets/klitih.png" id="2_6qpws"]
+[ext_resource type="Texture2D" uid="uid://v2y3tnv8pmjr" path="res://assets/Desain_tanpa_judul-removebg-preview.png" id="3_6qpws"]
+[ext_resource type="PackedScene" uid="uid://cpe4mqu1yd2n1" path="res://src/ui/EnemyHealtBar.tscn" id="4_iji4m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8dj5b"]
+size = Vector2(106.5, 85)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8dj5b"]
+radius = 312.10254
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ion6m"]
+radius = 65.0
+
+[node name="Klitih" type="CharacterBody2D" unique_id=7678580]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_vkfxy")
+tipe_penyergap = null
+speed_patroli = 200.0
+speed_kejar = 240.0
+friction = 0.1
+max_hp = null
+damage_amount = null
+attack_rate = null
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2098040721]
+position = Vector2(-47, 3.0000002)
+rotation = 4.712389
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_6qpws")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1453930708]
+visible = false
+position = Vector2(-48, 0)
+shape = SubResource("RectangleShape2D_8dj5b")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=2006249591]
+path_desired_distance = 50.0
+target_desired_distance = 50.0
+debug_enabled = true
+
+[node name="SensorMata" type="Area2D" parent="." unique_id=1034330542]
+position = Vector2(-48, 0)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SensorMata" unique_id=1347789667]
+visible = false
+shape = SubResource("CircleShape2D_8dj5b")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1715286176]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=681594024]
+visible = false
+position = Vector2(-49, 0)
+shape = SubResource("CircleShape2D_ion6m")
+
+[node name="MataKlitih" type="Node2D" parent="." unique_id=1834080283]
+position = Vector2(-88, 0)
+
+[node name="MataKanan" type="PointLight2D" parent="MataKlitih" unique_id=1514033110]
+position = Vector2(0, -8)
+rotation = 4.712389
+color = Color(0.92941177, 0.03137255, 0.09411765, 1)
+energy = 0.7
+texture = ExtResource("3_6qpws")
+texture_scale = 0.05
+
+[node name="MataKiri" type="PointLight2D" parent="MataKlitih" unique_id=1281662688]
+position = Vector2(0, 8)
+rotation = 4.712389
+color = Color(0.92941177, 0.03137255, 0.09411765, 1)
+energy = 0.7
+texture = ExtResource("3_6qpws")
+texture_scale = 0.05
+
+[node name="EnemyHealthBar" parent="." unique_id=1468671765 instance=ExtResource("4_iji4m")]

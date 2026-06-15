@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cnffom2p1vhk2"]
+
+[ext_resource type="Script" uid="uid://c5ec7ht3gs1l" path="res://src/objects/base_item.gd" id="1_3ei6d"]
+[ext_resource type="Texture2D" uid="uid://dqmxrrnmix0ya" path="res://assets/baterai.png" id="2_v5bkc"]
+[ext_resource type="Texture2D" uid="uid://b5lmgrd0cihkf" path="res://assets/batu.png" id="3_8pv7q"]
+[ext_resource type="Texture2D" uid="uid://cevipyysrjlq0" path="res://assets/vest.png" id="4_3xnx6"]
+[ext_resource type="Texture2D" uid="uid://dghsjvbk3phem" path="res://assets/energydrink.png" id="5_yypu5"]
+[ext_resource type="Texture2D" uid="uid://bgcmeyswbm34y" path="res://assets/medkit.png" id="6_gvite"]
+[ext_resource type="Texture2D" uid="uid://v2y3tnv8pmjr" path="res://assets/Desain_tanpa_judul-removebg-preview.png" id="7_8pv7q"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v5bkc"]
+radius = 24.0
+
+[node name="BaseItem" type="Area2D" unique_id=1204332657]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_3ei6d")
+tekstur_item = Array[Texture2D]([ExtResource("2_v5bkc"), ExtResource("3_8pv7q"), ExtResource("4_3xnx6"), ExtResource("5_yypu5"), ExtResource("6_gvite")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2048069129]
+scale = Vector2(0.1, 0.1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=254937849]
+visible = false
+shape = SubResource("CircleShape2D_v5bkc")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1717226172]
+energy = 0.5
+texture = ExtResource("7_8pv7q")
+texture_scale = 0.4

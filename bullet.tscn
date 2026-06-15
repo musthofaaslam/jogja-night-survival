@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bsj4imphp6u1g"]
+
+[ext_resource type="Script" path="res://bullet.gd" id="1_v8qja"]
+[ext_resource type="Texture2D" path="res://src/actors/player/icon.svg" id="2_v8qja"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v8qja"]
+radius = 173.23395
+
+[node name="Bullet" type="Area2D" unique_id=1282849983]
+script = ExtResource("1_v8qja")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1889255435]
+scale = Vector2(-0.15, -0.15)
+texture = ExtResource("2_v8qja")
+region_rect = Rect2(180, 78, 254, 252)
+region_filter_clip_enabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=662493429]
+scale = Vector2(0.5, 0.5)
+shape = SubResource("CircleShape2D_v8qja")

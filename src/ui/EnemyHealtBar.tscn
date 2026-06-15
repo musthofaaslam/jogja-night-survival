@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cpe4mqu1yd2n1"]
+
+[ext_resource type="Script" path="res://src/ui/enemy_healt_bar.gd" id="1_jcbap"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jcbap"]
+bg_color = Color(1, 0, 0, 1)
+
+[node name="EnemyHealthBar" type="Node2D" unique_id=1503060676]
+script = ExtResource("1_jcbap")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1525200852]
+offset_left = -131.0
+offset_top = 19.0
+offset_right = -91.0
+offset_bottom = 26.0
+rotation = 4.712389
+theme_override_styles/fill = SubResource("StyleBoxFlat_jcbap")
+show_percentage = false

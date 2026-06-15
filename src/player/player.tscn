@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://bo0upuvmeyl0w"]
+
+[ext_resource type="Script" uid="uid://grkrlbh64xhq" path="res://src/player/player.gd" id="1_tps1c"]
+[ext_resource type="PackedScene" uid="uid://cc4eheqwcmkk0" path="res://src/objects/bullet.tscn" id="2_6llfm"]
+[ext_resource type="Texture2D" uid="uid://cisqtmmr7wg61" path="res://assets/Background.png" id="3_244u8"]
+[ext_resource type="Texture2D" uid="uid://v2y3tnv8pmjr" path="res://assets/Desain_tanpa_judul-removebg-preview.png" id="4_6llfm"]
+[ext_resource type="Texture2D" uid="uid://u7iunisredg1" path="res://assets/Desain_tanpa_judul__2_-removebg-preview.png" id="4_jiejy"]
+[ext_resource type="Script" uid="uid://drtcvylleqyee" path="res://src/player/point_light_2d.gd" id="5_5f2sf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1x8di"]
+size = Vector2(89, 80)
+
+[node name="Player" type="CharacterBody2D" unique_id=1680141125 groups=["Player"]]
+y_sort_enabled = true
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1_tps1c")
+bullet_scene = ExtResource("2_6llfm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=803272768]
+position = Vector2(-90.00001, 30)
+rotation = 4.712389
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_244u8")
+centered = false
+region_rect = Rect2(0, 0, 500, 500)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=76598839]
+visible = false
+position = Vector2(-44.5, -9)
+shape = SubResource("RectangleShape2D_1x8di")
+
+[node name="Senter" type="PointLight2D" parent="." unique_id=1136466051]
+position = Vector2(-84.000015, -1.4210855e-13)
+rotation = 4.712389
+scale = Vector2(4.9, 8.231)
+color = Color(1, 1, 0.85882354, 1)
+energy = 0.5
+shadow_enabled = true
+shadow_filter = 2
+texture = ExtResource("4_jiejy")
+offset = Vector2(0, 12)
+texture_scale = 0.3
+script = ExtResource("5_5f2sf")
+
+[node name="RadarSenter" type="Area2D" parent="Senter" unique_id=2088637529]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Senter/RadarSenter" unique_id=1998912265]
+light_mask = 4
+visibility_layer = 0
+position = Vector2(6.530612, -7.2895126)
+scale = Vector2(1.5758091, 2.220616)
+polygon = PackedVector2Array(-2.2575316, 13.146211, 11.396803, 35.89035, 4.273082, 38.295036, -3.890184, 38.41653, -12.053449, 38.295036, -20.721457, 35.89035, -6.1350822, 12.903227)
+
+[node name="AuraPlayer" type="PointLight2D" parent="." unique_id=1900295968]
+position = Vector2(-55, -1.3552527e-20)
+rotation = 4.712389
+scale = Vector2(1.0363637, 1.038606)
+color = Color(1, 1, 0.85882354, 1)
+energy = 0.5
+shadow_enabled = true
+shadow_filter = 2
+texture = ExtResource("4_6llfm")
+texture_scale = 0.6
+script = ExtResource("5_5f2sf")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=405677530]
+position_smoothing_enabled = true
+
+[node name="MoncongSenjata" type="Marker2D" parent="." unique_id=662769832]
+position = Vector2(20, 0)
+rotation = 4.712389

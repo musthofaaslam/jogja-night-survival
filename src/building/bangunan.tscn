@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://b8oqsscu5a6i5"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_2gs01"]
+friction = 0.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2gs01"]
+load_path = "res://.godot/imported/kantor1-removebg-preview.png-5522fe9000343206d8b3e1b408aaf9b9.ctex"
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_2gs01"]
+cull_mode = 1
+polygon = PackedVector2Array(-169.22275, -130.50887, 158.12616, -129.56995, 153.5026, 142.71472, -175.69576, 145.53146)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2gs01"]
+size = Vector2(65.5, 291)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8buj5"]
+size = Vector2(358, 58.5)
+
+[node name="bangunan" type="StaticBody2D" unique_id=1985153010]
+y_sort_enabled = true
+collision_mask = 0
+physics_material_override = SubResource("PhysicsMaterial_2gs01")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1369983361]
+texture = SubResource("CompressedTexture2D_2gs01")
+region_enabled = true
+region_rect = Rect2(0, 0, 360, 360)
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="." unique_id=1153486858]
+position = Vector2(11, 9.536743e-07)
+scale = Vector2(1.0814149, 1.0650618)
+occluder = SubResource("OccluderPolygon2D_2gs01")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1420619104]
+visible = false
+position = Vector2(-143.75, 8)
+shape = SubResource("RectangleShape2D_2gs01")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1449290894]
+visible = false
+position = Vector2(148, 8)
+shape = SubResource("RectangleShape2D_2gs01")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1918788154]
+visible = false
+position = Vector2(1, 130.5)
+shape = SubResource("RectangleShape2D_8buj5")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=800526449]
+visible = false
+position = Vector2(6, -117.25)
+shape = SubResource("RectangleShape2D_8buj5")

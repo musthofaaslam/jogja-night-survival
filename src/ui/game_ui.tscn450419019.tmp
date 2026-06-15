@@ -1,0 +1,453 @@
+[gd_scene format=3 uid="uid://v6ncp1p607jq"]
+
+[ext_resource type="Script" uid="uid://c35lh0oolisqa" path="res://src/ui/game_ui.gd" id="1_yubou"]
+[ext_resource type="Texture2D" uid="uid://x8bfqfq6e5ci" path="res://assets/hearts-removebg-preview.png" id="2_jdnd6"]
+[ext_resource type="Texture2D" uid="uid://bv5c55sip80hl" path="res://assets/kevlar-vest__1_-removebg-preview.png" id="3_uoilq"]
+[ext_resource type="Texture2D" uid="uid://dqmxrrnmix0ya" path="res://assets/baterai.png" id="4_blig7"]
+[ext_resource type="Texture2D" uid="uid://cdj4x4hojx13i" path="res://assets/electric-removebg-preview.png" id="5_xtgum"]
+[ext_resource type="FontFile" uid="uid://c5yxw5f80ux2q" path="res://assets/font/scary_brusher/Scary Brusher.ttf" id="6_7ft61"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blig7"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0, 0, 0, 0.32941177)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xtgum"]
+bg_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jlfe0"]
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xhlgw"]
+bg_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r30kv"]
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7ft61"]
+bg_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uoilq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n7cae"]
+bg_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jdnd6"]
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3bvhv"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0, 0, 0, 0.7058824)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y7b5m"]
+bg_color = Color(2.851747e-06, 0.24970609, 0.027325127, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uqa11"]
+bg_color = Color(0.5294118, 0.07058824, 0.07058824, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rf5aj"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0, 0, 0, 0.7058824)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mgyyd"]
+bg_color = Color(2.851747e-06, 0.24970609, 0.027325127, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1fj3u"]
+bg_color = Color(0.5294118, 0.07058824, 0.07058824, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sq40h"]
+bg_color = Color(0, 0.2509804, 0.02745098, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_54xhk"]
+bg_color = Color(0.6117647, 0.09411765, 0.0627451, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="GameUI" type="CanvasLayer" unique_id=1226839432]
+process_mode = 3
+script = ExtResource("1_yubou")
+
+[node name="HUDUtama" type="PanelContainer" parent="." unique_id=1615059894]
+offset_right = 240.0
+offset_bottom = 196.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_blig7")
+
+[node name="KolomUtama" type="VBoxContainer" parent="HUDUtama" unique_id=1717592454]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BarisDarah" type="HBoxContainer" parent="HUDUtama/KolomUtama" unique_id=1488140497]
+layout_mode = 2
+
+[node name="IkonDarah" type="TextureRect" parent="HUDUtama/KolomUtama/BarisDarah" unique_id=110223971]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+texture = ExtResource("2_jdnd6")
+expand_mode = 1
+
+[node name="BarDarah" type="ProgressBar" parent="HUDUtama/KolomUtama/BarisDarah" unique_id=2106792382]
+custom_minimum_size = Vector2(150, 16)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_xtgum")
+theme_override_styles/fill = SubResource("StyleBoxFlat_jlfe0")
+show_percentage = false
+
+[node name="BarisVest" type="HBoxContainer" parent="HUDUtama/KolomUtama" unique_id=2039711736]
+layout_mode = 2
+
+[node name="IkonVest" type="TextureRect" parent="HUDUtama/KolomUtama/BarisVest" unique_id=1802139712]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+texture = ExtResource("3_uoilq")
+expand_mode = 1
+
+[node name="BarVest" type="ProgressBar" parent="HUDUtama/KolomUtama/BarisVest" unique_id=527135629]
+custom_minimum_size = Vector2(150, 16)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_xhlgw")
+theme_override_styles/fill = SubResource("StyleBoxFlat_r30kv")
+show_percentage = false
+
+[node name="BarisBaterai" type="HBoxContainer" parent="HUDUtama/KolomUtama" unique_id=1112676142]
+layout_mode = 2
+
+[node name="IkonBaterai" type="TextureRect" parent="HUDUtama/KolomUtama/BarisBaterai" unique_id=630077543]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+texture = ExtResource("4_blig7")
+expand_mode = 1
+
+[node name="BarBaterai" type="ProgressBar" parent="HUDUtama/KolomUtama/BarisBaterai" unique_id=496374027]
+custom_minimum_size = Vector2(150, 16)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_7ft61")
+theme_override_styles/fill = SubResource("StyleBoxFlat_uoilq")
+show_percentage = false
+
+[node name="BarisStamina" type="HBoxContainer" parent="HUDUtama/KolomUtama" unique_id=141037279]
+layout_mode = 2
+
+[node name="IkonStamina" type="TextureRect" parent="HUDUtama/KolomUtama/BarisStamina" unique_id=2001639419]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+texture = ExtResource("5_xtgum")
+expand_mode = 1
+
+[node name="BarStamina" type="ProgressBar" parent="HUDUtama/KolomUtama/BarisStamina" unique_id=1629522457]
+custom_minimum_size = Vector2(150, 16)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_n7cae")
+theme_override_styles/fill = SubResource("StyleBoxFlat_jdnd6")
+show_percentage = false
+
+[node name="BungkusTeks" type="MarginContainer" parent="HUDUtama/KolomUtama" unique_id=550897036]
+layout_mode = 2
+
+[node name="KolomTeks" type="VBoxContainer" parent="HUDUtama/KolomUtama/BungkusTeks" unique_id=1707795956]
+layout_mode = 2
+
+[node name="LabelAmunisi" type="Label" parent="HUDUtama/KolomUtama/BungkusTeks/KolomTeks" unique_id=338840990]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 24
+
+[node name="LabelJamMalam" type="Label" parent="HUDUtama/KolomUtama/BungkusTeks/KolomTeks" unique_id=302192273]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 24
+
+[node name="HasilGameContainer" type="Control" parent="." unique_id=1653925925]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="GameOverPanel" type="PanelContainer" parent="HasilGameContainer" unique_id=1956456382]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(450, 400)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.5
+offset_top = -31.0
+offset_right = 61.5
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3bvhv")
+
+[node name="KolomKalah" type="VBoxContainer" parent="HasilGameContainer/GameOverPanel" unique_id=863114862]
+layout_mode = 2
+
+[node name="LabelJudulKalah" type="Label" parent="HasilGameContainer/GameOverPanel/KolomKalah" unique_id=363666192]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7137255, 0.07058824, 0.07058824, 1)
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 56
+text = "KOWE MODYAR"
+horizontal_alignment = 1
+
+[node name="LabelInfoKalah" type="Label" parent="HasilGameContainer/GameOverPanel/KolomKalah" unique_id=1669023410]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 240)
+layout_mode = 2
+
+[node name="TombolKalahBaris" type="HBoxContainer" parent="HasilGameContainer/GameOverPanel/KolomKalah" unique_id=1427885120]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="ButtonRestartKalah" type="Button" parent="HasilGameContainer/GameOverPanel/KolomKalah/TombolKalahBaris" unique_id=2130996437]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_y7b5m")
+text = "Mulai Lagi"
+
+[node name="ButtonKeluarKalah" type="Button" parent="HasilGameContainer/GameOverPanel/KolomKalah/TombolKalahBaris" unique_id=1963632451]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_uqa11")
+text = "Keluar
+"
+
+[node name="VictoryPanel" type="PanelContainer" parent="HasilGameContainer" unique_id=1540387759]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(450, 400)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -108.5
+offset_top = -31.0
+offset_right = 108.5
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rf5aj")
+
+[node name="KolomMenang" type="VBoxContainer" parent="HasilGameContainer/VictoryPanel" unique_id=780227605]
+layout_mode = 2
+
+[node name="LabelJudulMenang" type="Label" parent="HasilGameContainer/VictoryPanel/KolomMenang" unique_id=1323808695]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(2.851747e-06, 0.24970609, 0.027325127, 1)
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 56
+text = "JOGJA AMAN LURR"
+horizontal_alignment = 1
+
+[node name="LabelInfoMenang" type="Label" parent="HasilGameContainer/VictoryPanel/KolomMenang" unique_id=588140145]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 240)
+layout_mode = 2
+
+[node name="TombolMenangBaris" type="HBoxContainer" parent="HasilGameContainer/VictoryPanel/KolomMenang" unique_id=1749732072]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="ButtonRestartMenang" type="Button" parent="HasilGameContainer/VictoryPanel/KolomMenang/TombolMenangBaris" unique_id=775168468]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_mgyyd")
+text = "Mulai Lagi"
+
+[node name="ButtonKeluarMenang" type="Button" parent="HasilGameContainer/VictoryPanel/KolomMenang/TombolMenangBaris" unique_id=1312648633]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_1fj3u")
+text = "Keluar
+"
+
+[node name="IntroPanel" type="PanelContainer" parent="." unique_id=21211233]
+unique_name_in_owner = true
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -176.5
+offset_top = -153.0
+offset_right = 176.5
+offset_bottom = 153.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BackgroundGelap" type="ColorRect" parent="IntroPanel" unique_id=2010295102]
+layout_mode = 2
+color = Color(0.043137256, 0.047058824, 0.0627451, 0.8627451)
+
+[node name="EfekCahayaMenu" type="TextureRect" parent="IntroPanel" unique_id=1158179628]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="IntroPanel" unique_id=1339755309]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="IntroPanel/MarginContainer" unique_id=2024994136]
+layout_mode = 2
+
+[node name="LabelJudulAtas" type="Label" parent="IntroPanel/MarginContainer/VBoxContainer" unique_id=1991295032]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.2509804, 0.02745098, 1)
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 56
+text = "JOGJA NIGHT"
+horizontal_alignment = 1
+
+[node name="LabelJudulBawah" type="Label" parent="IntroPanel/MarginContainer/VBoxContainer" unique_id=702104625]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5294118, 0.07058824, 0.07058824, 1)
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 56
+text = "Survival"
+horizontal_alignment = 1
+
+[node name="LabelSubJudul" type="Label" parent="IntroPanel/MarginContainer/VBoxContainer" unique_id=1375590516]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6666667, 0.6666667, 0.6666667, 1)
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_font_sizes/font_size = 20
+text = "Bertahanlah hingga pukul 04:00 WIB
+ dari kepungan Klitih"
+horizontal_alignment = 1
+
+[node name="ControlSpacer" type="Control" parent="IntroPanel/MarginContainer/VBoxContainer" unique_id=2064686221]
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+
+[node name="MenuTombol" type="HBoxContainer" parent="IntroPanel/MarginContainer/VBoxContainer" unique_id=1167431505]
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="ButtonMulaiGame" type="Button" parent="IntroPanel/MarginContainer/VBoxContainer/MenuTombol" unique_id=1041296396]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 25)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_styles/normal = SubResource("StyleBoxFlat_sq40h")
+text = "Mulai Ronda"
+
+[node name="ButtonKeluarGame" type="Button" parent="IntroPanel/MarginContainer/VBoxContainer/MenuTombol" unique_id=1643418646]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 25)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_7ft61")
+theme_override_styles/normal = SubResource("StyleBoxFlat_54xhk")
+text = "Pulang"
+
+[node name="LoadingPanel" type="ColorRect" parent="." unique_id=353308703]
+unique_name_in_owner = true
+process_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="LoadingPanel" unique_id=343485983]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LabelLoading" type="Label" parent="LoadingPanel/CenterContainer" unique_id=1451552996]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
